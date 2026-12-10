@@ -59,9 +59,21 @@ section.block { border-top: 1px solid var(--border); padding-top: 64px; padding-
 .jokers { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; }
 .joker { background: var(--card); border: 1px solid var(--c); border-top-width: 5px; border-radius: 12px; padding: 18px 10px; text-align: center; transition: transform .2s; }
 .joker:hover { transform: translateY(-6px) rotate(-1.5deg); }
-.joker i { display: block; width: 52px; height: 52px; margin: 0 auto 10px; background: var(--c); -webkit-mask: var(--icon) center / contain no-repeat; mask: var(--icon) center / contain no-repeat; }
+.joker img { display: block; width: 84px; height: 84px; margin: 0 auto 8px; }
 .joker b { display: block; font-size: .95rem; }
 .joker span { display: block; font-size: .8rem; color: var(--muted); line-height: 1.35; margin-top: 4px; }
+
+.more { margin: 28px 0 14px; }
+.wall { display: grid; grid-template-columns: repeat(auto-fill, minmax(64px, 1fr)); gap: 10px; }
+.wall img { width: 100%; height: auto; }
+
+.bosses { display: grid; grid-template-columns: repeat(5, 1fr); gap: 14px; }
+.boss { background: #1C1C1C; color: #F7F4ED; border-radius: 12px; border-bottom: 5px solid var(--c); padding: 18px 10px; text-align: center; }
+.boss i { display: block; width: 60px; height: 60px; margin: 0 auto 10px; background: var(--c); -webkit-mask: var(--icon) center / contain no-repeat; mask: var(--icon) center / contain no-repeat; }
+.boss b { display: block; font-size: .95rem; }
+.boss span { display: block; font-size: .8rem; color: #ADAAA2; line-height: 1.35; margin-top: 4px; }
+
+.features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
 
 .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; }
 .stat { background: var(--recess); border-radius: 12px; padding: 22px; text-align: center; }
@@ -82,7 +94,9 @@ footer { border-top: 1px solid var(--border); padding-top: 28px; padding-bottom:
 @media (max-width: 780px) {
   .hero { grid-template-columns: 1fr; }
   .modes { grid-template-columns: 1fr; max-width: 340px; margin: 0 auto; }
-  .jokers { grid-template-columns: repeat(2, 1fr); }
+  .jokers, .bosses { grid-template-columns: repeat(2, 1fr); }
+  .features { grid-template-columns: 1fr; }
+  nav a { margin-left: 12px; font-size: .85rem; }
   .stats { grid-template-columns: repeat(2, 1fr); }
 }
 @media (prefers-reduced-motion: reduce) { .tile { animation: none; } .joker { transition: none; } }

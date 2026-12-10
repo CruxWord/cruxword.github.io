@@ -15,7 +15,7 @@
 
 <header class="wrap">
   <a class="logo" href="./">CruxWord</a>
-  <nav><a href="#modes">Modes</a><a href="#jokers">Jokers</a><a href="privacy.html">Privacy</a></nav>
+  <nav><a href="#modes">Modes</a><a href="#jokers">Jokers</a><a href="#bosses">Bosses</a><a href="privacy.html">Privacy</a></nav>
 </header>
 
 <main>
@@ -46,12 +46,12 @@
         <p>Chips × Mult scoring, a shop between rounds and 10 bosses. The Judge gives you exactly one hand.</p>
       </div>
       <div class="card">
-        <img src="img/ring.jpg" width="540" height="960" loading="lazy" alt="Crux Ring in Turkish: a wheel of letters with a trivia question">
+        <img src="img/ring.jpg" width="540" height="960" loading="lazy" alt="Crux Ring: a wheel of letters with a trivia question">
         <h3>Crux Ring</h3>
         <p>Go around the alphabet answering one clue per letter before the clock runs out.</p>
       </div>
       <div class="card">
-        <img src="img/crux5.jpg" width="540" height="960" loading="lazy" alt="Crux 5 in Turkish: guessing a five-letter word">
+        <img src="img/crux5.jpg" width="540" height="960" loading="lazy" alt="Crux 5: guessing a five-letter word">
         <h3>Crux 5</h3>
         <p>Six guesses to find a five-letter word. Play the daily one or keep going in unlimited.</p>
       </div>
@@ -62,11 +62,95 @@
     <h2>Build a combo</h2>
     <p class="sub">Jokers fire from left to right, so the order matters. Here is one lineup that takes down the final boss in a single word.</p>
     <div class="jokers">
-      <div class="joker" style="--c: var(--blue); --icon: url(img/heavy_anvil.png)"><i></i><b>Heavy Anvil</b><span>Extra Mult for high-value letters</span></div>
-      <div class="joker" style="--c: var(--rare); --icon: url(img/crystal_gaze.png)"><i></i><b>Crystal Gaze</b><span>Your last letter scores again</span></div>
-      <div class="joker" style="--c: var(--gold); --icon: url(img/ouroboros.png)"><i></i><b>Ouroboros</b><span>Copies the joker on its left</span></div>
-      <div class="joker" style="--c: var(--rare); --icon: url(img/wild_jester.png)"><i></i><b>Wild Jester</b><span>Multiplies for every special tile</span></div>
-      <div class="joker" style="--c: var(--rare); --icon: url(img/flame_chain.png)"><i></i><b>Flame Chain</b><span>Grows with each long word in a row</span></div>
+      <div class="joker" style="--c: var(--blue)"><img src="img/jokers/heavy_anvil.png" width="200" height="200" loading="lazy" alt=""><b>Heavy Anvil</b><span>Extra Mult for high-value letters</span></div>
+      <div class="joker" style="--c: var(--rare)"><img src="img/jokers/crystal_gaze.png" width="200" height="200" loading="lazy" alt=""><b>Crystal Gaze</b><span>Your last letter scores again</span></div>
+      <div class="joker" style="--c: var(--gold)"><img src="img/jokers/ouroboros.png" width="200" height="200" loading="lazy" alt=""><b>Ouroboros</b><span>Copies the joker on its left</span></div>
+      <div class="joker" style="--c: var(--rare)"><img src="img/jokers/wild_jester.png" width="200" height="200" loading="lazy" alt=""><b>Wild Jester</b><span>Multiplies for every special tile</span></div>
+      <div class="joker" style="--c: var(--rare)"><img src="img/jokers/flame_chain.png" width="200" height="200" loading="lazy" alt=""><b>Flame Chain</b><span>Grows with each long word in a row</span></div>
+    </div>
+    <p class="sub more">…and 25 more to find.</p>
+    <div class="wall">
+      <img src="img/jokers/battery.png" width="200" height="200" loading="lazy" alt="Battery joker">
+      <img src="img/jokers/blood_gem.png" width="200" height="200" loading="lazy" alt="Blood Gem joker">
+      <img src="img/jokers/bookmark.png" width="200" height="200" loading="lazy" alt="Bookmark joker">
+      <img src="img/jokers/clockwork.png" width="200" height="200" loading="lazy" alt="Clockwork joker">
+      <img src="img/jokers/compass.png" width="200" height="200" loading="lazy" alt="Compass joker">
+      <img src="img/jokers/consonant_wall.png" width="200" height="200" loading="lazy" alt="Consonant Wall joker">
+      <img src="img/jokers/elixir.png" width="200" height="200" loading="lazy" alt="Elixir joker">
+      <img src="img/jokers/fair_scales.png" width="200" height="200" loading="lazy" alt="Fair Scales joker">
+      <img src="img/jokers/featherweight.png" width="200" height="200" loading="lazy" alt="Featherweight joker">
+      <img src="img/jokers/first_blood.png" width="200" height="200" loading="lazy" alt="First Blood joker">
+      <img src="img/jokers/frost_bite.png" width="200" height="200" loading="lazy" alt="Frost Bite joker">
+      <img src="img/jokers/golden_crown.png" width="200" height="200" loading="lazy" alt="Golden Crown joker">
+      <img src="img/jokers/inkwell.png" width="200" height="200" loading="lazy" alt="Inkwell joker">
+      <img src="img/jokers/last_word.png" width="200" height="200" loading="lazy" alt="Last Word joker">
+      <img src="img/jokers/loaded_dice.png" width="200" height="200" loading="lazy" alt="Loaded Dice joker">
+      <img src="img/jokers/long_scroll.png" width="200" height="200" loading="lazy" alt="Long Scroll joker">
+      <img src="img/jokers/magnifying.png" width="200" height="200" loading="lazy" alt="Magnifying joker">
+      <img src="img/jokers/open_tome.png" width="200" height="200" loading="lazy" alt="Open Tome joker">
+      <img src="img/jokers/pocket_change.png" width="200" height="200" loading="lazy" alt="Pocket Change joker">
+      <img src="img/jokers/queen_gambit.png" width="200" height="200" loading="lazy" alt="Queen Gambit joker">
+      <img src="img/jokers/scrap_pile.png" width="200" height="200" loading="lazy" alt="Scrap Pile joker">
+      <img src="img/jokers/skeleton_key.png" width="200" height="200" loading="lazy" alt="Skeleton Key joker">
+      <img src="img/jokers/twin_echo.png" width="200" height="200" loading="lazy" alt="Twin Echo joker">
+      <img src="img/jokers/vowel_magnet.png" width="200" height="200" loading="lazy" alt="Vowel Magnet joker">
+      <img src="img/jokers/vowel_spark.png" width="200" height="200" loading="lazy" alt="Vowel Spark joker">
+    </div>
+  </section>
+
+  <section class="wrap block" id="bosses">
+    <h2>Ten bosses, ten new rules</h2>
+    <p class="sub">The word that won the last round might not even be allowed in this one.</p>
+    <div class="bosses">
+      <div class="boss" style="--c: #4A90E2; --icon: url(img/bosses/the_chains.png)"><i></i><b>The Chains</b><span>Two of your tiles are chained for the round</span></div>
+      <div class="boss" style="--c: #F5A623; --icon: url(img/bosses/the_judge.png)"><i></i><b>The Judge</b><span>One hand only, but a much lower target</span></div>
+      <div class="boss" style="--c: #AB47BC; --icon: url(img/bosses/the_mute.png)"><i></i><b>The Mute</b><span>Vowels give no chips</span></div>
+      <div class="boss" style="--c: #26C6DA; --icon: url(img/bosses/the_shatter.png)"><i></i><b>The Shatter</b><span>No repeated letters</span></div>
+      <div class="boss" style="--c: #FF7043; --icon: url(img/bosses/the_shear.png)"><i></i><b>The Shear</b><span>Five-letter words or longer</span></div>
+      <div class="boss" style="--c: #E0B841; --icon: url(img/bosses/the_tax.png)"><i></i><b>The Taxman</b><span>Every letter costs 1 gold</span></div>
+      <div class="boss" style="--c: #7986CB; --icon: url(img/bosses/the_veil.png)"><i></i><b>The Veil</b><span>Your first letter is weakened</span></div>
+      <div class="boss" style="--c: #26A69A; --icon: url(img/bosses/the_warden.png)"><i></i><b>The Warden</b><span>No discards</span></div>
+      <div class="boss" style="--c: #8BC34A; --icon: url(img/bosses/the_web.png)"><i></i><b>The Web</b><span>One played tile sticks to your hand</span></div>
+      <div class="boss" style="--c: #E53935; --icon: url(img/bosses/the_monolith.png)"><i></i><b>The Monolith</b><span>The final boss: a 35% higher target</span></div>
+    </div>
+  </section>
+
+  <section class="wrap block" id="tables">
+    <h2>Change the table</h2>
+    <p class="sub">Table sets swap the board, the tiles and the effects. Your words stay the same.</p>
+    <div class="modes">
+      <div class="card">
+        <img src="img/table_typewriter.jpg" width="540" height="960" loading="lazy" alt="The Vintage Typewriter table set: round typewriter keys on aged paper">
+        <h3>Vintage Typewriter</h3>
+        <p>Chrome-rimmed keys on aged paper.</p>
+      </div>
+      <div class="card">
+        <img src="img/table_jade.jpg" width="540" height="960" loading="lazy" alt="The Jade Mahjong Studio table set: porcelain tiles on green felt">
+        <h3>Jade Mahjong Studio</h3>
+        <p>Porcelain tiles on deep green felt.</p>
+      </div>
+      <div class="card">
+        <img src="img/table_lofi.jpg" width="540" height="960" loading="lazy" alt="The Midnight Vinyl table set: dark lacquer tiles on a walnut desk">
+        <h3>Midnight Vinyl</h3>
+        <p>Lacquer tiles on a walnut desk, late at night.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap block">
+    <div class="features">
+      <div class="card">
+        <h3>Weekly rankings</h3>
+        <p>Pick a name and climb five online leaderboards. Finish in the top five to earn a trophy and bonus Ink.</p>
+      </div>
+      <div class="card">
+        <h3>Question packs</h3>
+        <p>Take Crux Ring into Cinema &amp; TV, Science &amp; Space, History &amp; Mythology, Geography, or Sports &amp; Games.</p>
+      </div>
+      <div class="card">
+        <h3>Make it yours</h3>
+        <p>Earn Ink as you play and spend it on tile skins, avatars, frames and effects.</p>
+      </div>
     </div>
   </section>
 
