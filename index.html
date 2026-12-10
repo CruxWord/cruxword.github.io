@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CruxWord: a word roguelike for Android</title>
+<meta name="description" content="Spell words, collect jokers, beat bosses. A word roguelike in English and Turkish, with Crux Ring and Crux 5 modes.">
+<meta property="og:title" content="CruxWord: a word roguelike">
+<meta property="og:description" content="Spell words, collect jokers, beat bosses.">
+<meta property="og:image" content="https://cruxword.github.io/img/run.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%231C1C1C'/%3E%3Ctext x='16' y='23' font-family='Arial' font-size='20' font-weight='bold' text-anchor='middle' fill='%23F3F0E6'%3EC%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="wrap">
+  <a class="logo" href="./">CruxWord</a>
+  <nav><a href="#modes">Modes</a><a href="#jokers">Jokers</a><a href="privacy.html">Privacy</a></nav>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <div>
+      <div class="tiles" role="img" aria-label="Letter tiles spelling BLITZ">
+        <div class="tile">B<small>3</small></div>
+        <div class="tile">L<small>1</small></div>
+        <div class="tile">I<small>1</small></div>
+        <div class="tile">T<small>1</small></div>
+        <div class="tile">Z<small>10</small></div>
+      </div>
+      <h1>One word can break the game.</h1>
+      <p class="lead">CruxWord is a word roguelike. Spell with the tiles you draw, stack jokers that multiply your score, and survive eight antes of bosses that change the rules.</p>
+      <span class="badge">Coming soon to Google Play</span>
+      <p class="note mono">Android · English &amp; Türkçe</p>
+    </div>
+    <img class="phone" src="img/run.jpg" width="540" height="960" alt="A CruxWord run: the word BLITZ scoring against the final boss with five jokers">
+  </div>
+
+  <section class="wrap block" id="modes">
+    <h2>Three ways to play</h2>
+    <p class="sub">A long run when you have time, a quick puzzle when you don't.</p>
+    <div class="modes">
+      <div class="card">
+        <img src="img/boss.jpg" width="540" height="960" loading="lazy" alt="Boss intro for The Judge">
+        <h3>The Run</h3>
+        <p>Chips × Mult scoring, a shop between rounds and 10 bosses. The Judge gives you exactly one hand.</p>
+      </div>
+      <div class="card">
+        <img src="img/ring.jpg" width="540" height="960" loading="lazy" alt="Crux Ring in Turkish: a wheel of letters with a trivia question">
+        <h3>Crux Ring</h3>
+        <p>Go around the alphabet answering one clue per letter before the clock runs out.</p>
+      </div>
+      <div class="card">
+        <img src="img/crux5.jpg" width="540" height="960" loading="lazy" alt="Crux 5 in Turkish: guessing a five-letter word">
+        <h3>Crux 5</h3>
+        <p>Six guesses to find a five-letter word. Play the daily one or keep going in unlimited.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="wrap block" id="jokers">
+    <h2>Build a combo</h2>
+    <p class="sub">Jokers fire from left to right, so the order matters. Here is one lineup that takes down the final boss in a single word.</p>
+    <div class="jokers">
+      <div class="joker" style="--c: var(--blue); --icon: url(img/heavy_anvil.png)"><i></i><b>Heavy Anvil</b><span>Extra Mult for high-value letters</span></div>
+      <div class="joker" style="--c: var(--rare); --icon: url(img/crystal_gaze.png)"><i></i><b>Crystal Gaze</b><span>Your last letter scores again</span></div>
+      <div class="joker" style="--c: var(--gold); --icon: url(img/ouroboros.png)"><i></i><b>Ouroboros</b><span>Copies the joker on its left</span></div>
+      <div class="joker" style="--c: var(--rare); --icon: url(img/wild_jester.png)"><i></i><b>Wild Jester</b><span>Multiplies for every special tile</span></div>
+      <div class="joker" style="--c: var(--rare); --icon: url(img/flame_chain.png)"><i></i><b>Flame Chain</b><span>Grows with each long word in a row</span></div>
+    </div>
+  </section>
+
+  <section class="wrap block">
+    <div class="stats">
+      <div class="stat"><b>30</b><span class="mono">Jokers</span></div>
+      <div class="stat"><b>10</b><span class="mono">Bosses</span></div>
+      <div class="stat"><b>6</b><span class="mono">Starter bags</span></div>
+      <div class="stat"><b>2</b><span class="mono">Languages</span></div>
+    </div>
+  </section>
+</main>
+
+<footer class="wrap">
+  <span>© 2026 Kon Apps</span>
+  <a href="privacy.html">Privacy Policy · Gizlilik Politikası</a>
+</footer>
+
+</body>
+</html>
